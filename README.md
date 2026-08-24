@@ -1,8 +1,8 @@
-# 🔍 Find It — Ugandan Event Discovery Platform
+# Find It — Ugandan Event Discovery Platform
 
 A modern event discovery and hosting platform built for Uganda, allowing users to find, save, and attend local events while giving organizers powerful tools to host and manage them.
 
-## ✨ Features
+## Features
 
 - 🎉 **Event Discovery** — Browse, search, and filter events by category, city, and date
 - 🎟️ **Ticket Checkout** — Built-in checkout flow with promo code support
@@ -15,7 +15,7 @@ A modern event discovery and hosting platform built for Uganda, allowing users t
 - 🌐 **Multi-language** — Language context built in
 - 📱 **Responsive** — Mobile-first design
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Frontend** — React + TypeScript + Vite
 - **Styling** — Vanilla CSS with design tokens
@@ -23,7 +23,7 @@ A modern event discovery and hosting platform built for Uganda, allowing users t
 - **Maps** — Mapbox GL JS (`react-map-gl`)
 - **Icons** — Phosphor Icons
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### 1. Clone the repo
 ```bash
@@ -55,7 +55,7 @@ npm run dev
 
 Open [http://localhost:5173](http://localhost:5173) in your browser.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 src/
@@ -69,7 +69,7 @@ src/
 └── index.css         # Global styles & design tokens
 ```
 
-## 🔑 Environment Variables
+##  Environment Variables
 
 
 
