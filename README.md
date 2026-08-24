@@ -1,56 +1,123 @@
-# Welcome to your Expo app 👋
+# FindIT Mobile 📱✨
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+[![Expo SDK 57](https://img.shields.io/badge/Expo-SDK%2057-000000?style=for-the-badge&logo=expo&logoColor=white)](https://docs.expo.dev/versions/v57.0.0/)
+[![React Native](https://img.shields.io/badge/React_Native-0.86-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactnative.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0+-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Supabase](https://img.shields.io/badge/Supabase-Database%20%26%20Auth-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)](https://supabase.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
-## Get started
+> **FindIT Mobile** is a powerful cross-platform mobile application designed for event discovery, ticketing, event management, and social hosting. Built with Expo SDK 57, Expo Router, and Supabase.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 🚀 What the Project Does
 
-2. Start the app
+**FindIT Mobile** bridges the gap between event organizers and attendees by offering a unified mobile platform to discover, create, manage, and attend events.
 
-   ```bash
-   npx expo start
-   ```
+### Key Features
 
-In the output, you'll find options to open the app in a
+- 🔍 **Event Discovery & Smart Search**: Browse upcoming events, filter by categories (Music, Tech, Sports, Nightlife, etc.), and search by keywords or location.
+- 🗺️ **Interactive Map View**: Discover live events around you on an interactive map powered by `react-native-maps` and Mapbox location services.
+- 📅 **Event Calendar**: Track registered events and view upcoming schedules with an integrated calendar view.
+- 🎫 **Event Creation & Host Suite**: Effortlessly list new events with custom details, dates, ticket pricing, categories, and cover images.
+- 📷 **QR Ticket Scanning & Check-in**: Scan tickets in real-time using Expo Camera for quick, secure entry management.
+- 📊 **Host Analytics**: Access detailed event performance metrics, ticket sales overview, and attendee stats.
+- 👤 **Profiles & Social Hosting**: Manage user profiles, follow favorite hosts, and complete KYB (Know Your Business) host verification.
+- 🌙 **Dark & Light Mode**: Seamless dark and light themes with dynamic context-driven styling.
+- 🔔 **Push Notifications**: Receive instant updates, registration confirmations, and event reminders.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🛠️ Technologies Used
 
-## Get a fresh project
+### Frontend & Core
+- **Framework**: [Expo SDK 57](https://docs.expo.dev/versions/v57.0.0/) & [React Native 0.86](https://reactnative.dev/)
+- **Routing**: [Expo Router v4/v5](https://docs.expo.dev/router/introduction/) (File-based navigation)
+- **Language**: [TypeScript](https://www.typescriptlang.org/)
 
-When you're ready, run:
+### Backend & Infrastructure
+- **Database & Auth**: [Supabase JS Client](https://supabase.com/) (`@supabase/supabase-js`)
+- **Geolocation & Maps**: `react-native-maps`, `expo-location`, Mapbox API
+
+### UI, Animations & Icons
+- **Icons**: `phosphor-react-native`, `expo-symbols`
+- **Animations & Styling**: `react-native-reanimated`, `expo-glass-effect`, `react-native-svg`
+- **UI Components**: `@expo/ui`, `@react-native-community/datetimepicker`
+
+### Hardware & Utilities
+- **Camera & Scanning**: `expo-camera`, `react-native-qrcode-svg`
+- **File & Storage**: `expo-image-picker`, `expo-document-picker`, `@react-native-async-storage/async-storage`
+- **Notifications & Web**: `expo-notifications`, `expo-web-browser`, `expo-sharing`
+
+---
+
+## 💻 How to Run It
+
+### Prerequisites
+
+Ensure you have the following installed on your machine:
+- [Node.js](https://nodejs.org/) (v18 or later recommended)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
+- [Expo Go](https://expo.dev/go) app on your mobile device OR an Android Emulator / iOS Simulator.
+
+### 1. Clone the Repository
 
 ```bash
-npm run reset-project
+git clone https://github.com/your-username/FindIT-Mobile.git
+cd FindIT-Mobile
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+### 2. Install Dependencies
 
-### Other setup steps
+```bash
+npm install
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+### 3. Configure Environment Variables
 
-## Learn more
+Create a `.env` file in the root directory and populate it with your configuration:
 
-To learn more about developing your project with Expo, look at the following resources:
+```env
+EXPO_PUBLIC_SUPABASE_URL=https://your-supabase-instance.supabase.co
+EXPO_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
+GOOGLE_MAPS_API_KEY=your_google_maps_api_key
+EXPO_PUBLIC_MAPBOX_TOKEN=your_mapbox_token
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### 4. Start the Application
 
-## Join the community
+Start the Expo development server:
 
-Join our community of developers creating universal apps.
+```bash
+npm start
+# or
+npx expo start
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### 5. Run on Specific Platforms
+
+- **Android (Emulator/Device)**:
+  ```bash
+  npm run android
+  ```
+- **iOS (Simulator)**:
+  ```bash
+  npm run ios
+  ```
+- **Web Browser**:
+  ```bash
+  npm run web
+  ```
+
+---
+
+## 🌐 Live Demo
+
+- **Live Web Demo**: [https://findit-mobile.vercel.app](https://findit-mobile.vercel.app) *(Replace with your live demo URL if applicable)*
+- **Expo Go Sandbox**: Open Expo Go on your mobile device and scan the QR code generated by `npx expo start`.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
